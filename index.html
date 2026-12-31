@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كل سنة وأنتِ لولو ❤️</title>
+<meta name="theme-color" content="#0b0416">
+<meta property="og:title" content="في حاجة مستنياكي يا لولو 🎁">
+<meta property="og:description" content="هدية صغيرة بتفتح الساعة ١٢ بالليل.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elwan3690-cpu.github.io/hala/">
+<meta property="og:image" content="https://elwan3690-cpu.github.io/hala/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --ink:#fdf6ff;
+    --muted:rgba(253,246,255,.62);
+    --gold:#f5c86b;
+    --rose:#ff7a9c;
+    --lilac:#b98bff;
+  }
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100dvh;
+    font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(120% 80% at 15% -10%, rgba(185,139,255,.28), transparent 60%),
+      radial-gradient(110% 70% at 95% 5%, rgba(255,122,156,.22), transparent 55%),
+      radial-gradient(120% 90% at 50% 115%, rgba(245,200,107,.16), transparent 60%),
+      linear-gradient(175deg,#140726 0%,#0d0519 45%,#080312 100%);
+    background-attachment:fixed;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  #sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+  .stage{
+    position:relative;z-index:1;
+    min-height:100dvh;
+    display:grid;place-items:center;
+    padding:clamp(18px,5vw,48px) clamp(16px,5vw,40px);
+    padding-bottom:calc(clamp(18px,5vw,48px) + env(safe-area-inset-bottom));
+  }
+  .card{
+    width:100%;max-width:520px;
+    text-align:center;
+    padding:clamp(26px,7vw,44px) clamp(20px,6vw,40px);
+    border-radius:clamp(24px,7vw,32px);
+    background:
+      linear-gradient(160deg, rgba(255,255,255,.085), rgba(255,255,255,.025) 55%, rgba(255,255,255,.05));
+    border:1px solid rgba(255,255,255,.12);
+    box-shadow:
+      0 30px 80px -30px rgba(0,0,0,.9),
+      inset 0 1px 0 rgba(255,255,255,.16);
+    backdrop-filter:blur(18px) saturate(130%);
+    -webkit-backdrop-filter:blur(18px) saturate(130%);
+    animation:cardIn .9s cubic-bezier(.16,.84,.3,1) both;
+  }
+  @keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:clamp(12px,3.4vw,13.5px);font-weight:600;
+    letter-spacing:.2px;
+    padding:8px 16px;border-radius:999px;
+    color:#ffe9c4;
+    background:rgba(245,200,107,.11);
+    border:1px solid rgba(245,200,107,.32);
+    box-shadow:0 0 24px -8px rgba(245,200,107,.5);
+  }
+  .pill .dot{
+    width:7px;height:7px;border-radius:50%;background:var(--rose);
+    box-shadow:0 0 0 0 rgba(255,122,156,.7);
+    animation:pulse 2.2s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(255,122,156,.55)}
+    70%{box-shadow:0 0 0 10px rgba(255,122,156,0)}
+    100%{box-shadow:0 0 0 0 rgba(255,122,156,0)}
+  }
+
+  h1{
+    font-family:"El Messiri","Cairo",serif;
+    font-weight:700;
+    font-size:clamp(28px,8.6vw,40px);
+    line-height:1.28;
+    margin:18px 0 6px;
+    background:linear-gradient(120deg,#fff 15%,#ffd9e4 45%,#f7d38a 80%);
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;
+  }
+  .sub{
+    font-size:clamp(14px,3.9vw,15.5px);
+    color:var(--muted);
+    font-weight:400;
+    line-height:1.85;
+    margin:0 auto;
+    max-width:34ch;
+  }
+
+  .clock{
+    display:flex;justify-content:center;gap:clamp(8px,2.6vw,12px);
+    margin:clamp(22px,6vw,30px) 0 clamp(16px,4vw,20px);
+  }
+  .unit{
+    flex:1 1 0;max-width:104px;
+    padding:clamp(12px,3.6vw,16px) 4px clamp(9px,2.6vw,12px);
+    border-radius:18px;
+    background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.11);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.14);
+  }
+  .num{
+    display:block;
+    font-family:"El Messiri","Cairo",serif;
+    font-weight:700;
+    font-size:clamp(28px,9.5vw,40px);
+    line-height:1;
+    font-variant-numeric:tabular-nums;
+    background:linear-gradient(180deg,#fff,#ffc9d8 60%,#f5c86b);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lbl{
+    display:block;margin-top:8px;
+    font-size:clamp(10.5px,2.9vw,12px);
+    color:var(--muted);font-weight:600;
+    letter-spacing:.3px;
+  }
+  .hint{
+    font-size:clamp(12.5px,3.5vw,13.5px);
+    color:rgba(253,246,255,.5);
+    margin:0;
+  }
+  .eighteen{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:clamp(64px,18vw,78px);height:clamp(64px,18vw,78px);
+    margin:0 auto 6px;
+    border-radius:50%;
+    font-family:"El Messiri",serif;font-weight:700;
+    font-size:clamp(22px,6.4vw,28px);
+    color:#1a0a12;
+    background:linear-gradient(150deg,#ffe9b0,#f5c86b 45%,#ff9db6);
+    box-shadow:0 14px 40px -14px rgba(245,200,107,.8), inset 0 2px 0 rgba(255,255,255,.6);
+    animation:bob 4s ease-in-out infinite;
+  }
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+  .reveal{display:none}
+  .reveal.on{display:block}
+  .locked.off{display:none}
+
+  .lines{
+    margin:clamp(16px,4.5vw,22px) 0 0;
+    display:grid;gap:clamp(9px,2.6vw,12px);
+  }
+  .lines p{
+    margin:0;
+    font-size:clamp(15.5px,4.3vw,17.5px);
+    line-height:1.95;
+    color:rgba(253,246,255,.9);
+    font-weight:400;
+  }
+  .lines p.strong{
+    font-weight:700;
+    font-size:clamp(17px,4.8vw,19px);
+    color:#fff;
+  }
+  .heart{display:block;margin:2px auto 0;filter:drop-shadow(0 6px 18px rgba(255,122,156,.45))}
+  .cake{display:inline-block;vertical-align:-.24em;margin-inline-start:.28em;filter:drop-shadow(0 4px 12px rgba(245,200,107,.35))}
+  .sign{
+    margin:clamp(20px,5.5vw,26px) 0 0;
+    font-size:clamp(13px,3.6vw,14px);
+    font-weight:600;
+    color:rgba(255,236,214,.82);
+    letter-spacing:.4px;
+  }
+  .stagger>*{animation:rise .8s cubic-bezier(.16,.84,.3,1) both}
+  .stagger>*:nth-child(1){animation-delay:.05s}
+  .stagger>*:nth-child(2){animation-delay:.18s}
+  .stagger>*:nth-child(3){animation-delay:.31s}
+  .stagger>*:nth-child(4){animation-delay:.44s}
+  .stagger>*:nth-child(5){animation-delay:.57s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.001s!important;animation-iteration-count:1!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main class="stage">
+  <section class="card locked" id="locked" aria-live="polite">
+    <span class="pill"><span class="dot"></span> في حاجة مستنياكي</span>
+    <h1>باقي شويّة يا لولو</h1>
+    <p class="sub">الهدية دي مقفولة لحد ما الساعة تبقى ١٢ بالليل، وبعدها بتفتح لوحدها.</p>
+    <div class="clock" id="clock">
+      <div class="unit"><span class="num" id="hh">00</span><span class="lbl">ساعة</span></div>
+      <div class="unit"><span class="num" id="mm">00</span><span class="lbl">دقيقة</span></div>
+      <div class="unit"><span class="num" id="ss">00</span><span class="lbl">ثانية</span></div>
+    </div>
+    <p class="hint">سيبها مفتوحة لو ينفع</p>
+  </section>
+
+  <section class="card reveal" id="unlocked" hidden>
+    <div class="stagger">
+      <div class="eighteen">18</div>
+      <h1>كل سنة وأنتِ لولو</h1>
+      <svg class="heart" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true">
+        <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ff9db6"/><stop offset="1" stop-color="#f5c86b"/>
+        </linearGradient></defs>
+        <path d="M12 20.7 3.9 12.6a4.8 4.8 0 0 1 6.8-6.8l1.3 1.3 1.3-1.3a4.8 4.8 0 1 1 6.8 6.8L12 20.7Z" fill="url(#hg)"/>
+      </svg>
+      <div class="lines">
+        <p>مش هقولك الكلام المعتاد، ولا ألف مبروك اللي بتتقال كل سنة.</p>
+        <p>هقولك إني مبسوط إنك في حياتي، وإن الـ18 بقت أحلى بوجودك فيها.</p>
+        <p class="strong">كل سنة وأنتِ أسعد يا مدلّعة، وعيد ميلاد سعيد يا هاله<svg class="cake" viewBox="0 0 32 32" width="31" height="31" aria-hidden="true"><path d="M16 2.6c1.7 2 2.5 3.4 2.5 4.6a2.5 2.5 0 1 1-5 0c0-1.2.8-2.6 2.5-4.6z" fill="#f5c86b"/><rect x="14.9" y="9.2" width="2.2" height="4.2" rx="1.1" fill="#ffe9c4"/><path d="M5.6 17.2c2.1 0 2.7 1.7 5.2 1.7s3.1-1.7 5.2-1.7 2.7 1.7 5.2 1.7 3.1-1.7 5.2-1.7v3.4c0 .9-.8 1.7-1.7 1.7H7.3c-.9 0-1.7-.8-1.7-1.7v-3.4z" fill="#ff9db6"/><rect x="5.6" y="23.2" width="20.8" height="6.4" rx="2.2" fill="#f5c86b"/></svg></p>
+      </div>
+      <p class="sign">— محمد</p>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var TARGET = new Date("2027-01-01T00:00:00+02:00").getTime();
+  var lockedEl = document.getElementById("locked");
+  var revealEl = document.getElementById("unlocked");
+  var hh = document.getElementById("hh"), mm = document.getElementById("mm"), ss = document.getElementById("ss");
+  var done = false;
+  var preview = new URLSearchParams(location.search).get("preview");
+
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+
+  function showReveal(withBurst){
+    if (done) return;
+    done = true;
+    lockedEl.classList.add("off");
+    revealEl.hidden = false;
+    revealEl.classList.add("on");
+    if (withBurst) { burst(); document.title = "كل سنة وأنتِ لولو ❤️"; }
+  }
+
+  function tick(){
+    if (preview === "1") { showReveal(false); return; }
+    var left = TARGET - Date.now();
+    if (left <= 0) { showReveal(true); return; }
+    var total = Math.floor(left / 1000);
+    hh.textContent = pad(Math.floor(total / 3600));
+    mm.textContent = pad(Math.floor((total % 3600) / 60));
+    ss.textContent = pad(total % 60);
+    setTimeout(tick, 1000 - (left % 1000));
+  }
+
+  /* ---- ambience: slow floating sparks + hearts ---- */
+  var cv = document.getElementById("sky"), ctx = cv.getContext("2d");
+  var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var ambient = [], confetti = [];
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function resize(){
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  window.addEventListener("resize", resize);
+
+  var GLYPHS = ["✦", "✧", "❤", "·", "✩"];
+  var COLORS = ["#f5c86b", "#ff7a9c", "#b98bff", "#ffffff", "#ffd9e4"];
+
+  function seed(){
+    ambient = [];
+    var n = Math.min(46, Math.round((W * H) / 22000));
+    for (var i = 0; i < n; i++){
+      ambient.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 1 + Math.random() * 2.2,
+        s: 0.12 + Math.random() * 0.5,
+        a: 0.15 + Math.random() * 0.45,
+        g: Math.random() < 0.16 ? GLYPHS[Math.floor(Math.random() * 3)] : null,
+        c: COLORS[Math.floor(Math.random() * COLORS.length)]
+      });
+    }
+  }
+
+  function burst(){
+    var count = Math.min(120, Math.round(W / 4));
+    for (var i = 0; i < count; i++){
+      confetti.push({
+        x: W / 2 + (Math.random() - 0.5) * W * 0.5,
+        y: H * 0.42 + (Math.random() - 0.5) * 60,
+        vx: (Math.random() - 0.5) * 7,
+        vy: -2 - Math.random() * 8,
+        r: 1.6 + Math.random() * 3,
+        rot: Math.random() * Math.PI,
+        vr: (Math.random() - 0.5) * 0.25,
+        life: 1,
+        c: COLORS[Math.floor(Math.random() * COLORS.length)],
+        g: Math.random() < 0.35 ? GLYPHS[Math.floor(Math.random() * 3)] : null
+      });
+    }
+  }
+
+  function frame(){
+    ctx.clearRect(0, 0, W, H);
+    var i, p;
+    for (i = 0; i < ambient.length; i++){
+      p = ambient[i];
+      p.y -= p.s;
+      if (p.y < -12) { p.y = H + 12; p.x = Math.random() * W; }
+      ctx.globalAlpha = p.a;
+      if (p.g){
+        ctx.fillStyle = p.c;
+        ctx.font = (p.r * 5) + "px Cairo, serif";
+        ctx.fillText(p.g, p.x, p.y);
+      } else {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = p.c;
+        ctx.fill();
+      }
+    }
+    for (i = confetti.length - 1; i >= 0; i--){
+      p = confetti[i];
+      p.vy += 0.16; p.vx *= 0.995;
+      p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+      p.life -= 0.0055;
+      if (p.life <= 0 || p.y > H + 30){ confetti.splice(i, 1); continue; }
+      ctx.globalAlpha = Math.max(0, Math.min(1, p.life));
+      ctx.fillStyle = p.c;
+      if (p.g){
+        ctx.font = (p.r * 6) + "px Cairo, serif";
+        ctx.fillText(p.g, p.x, p.y);
+      } else {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+
+  resize(); seed(); tick();
+  if (!reduce) requestAnimationFrame(frame); else ctx.clearRect(0, 0, W, H);
+  if (preview === "1"){
+    // let the reveal settle before a capture
+    setTimeout(function(){ burst(); }, 500);
+  }
+})();
+</script>
+</body>
+</html>
